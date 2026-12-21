@@ -1,134 +1,333 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="apt12.top 的个人主页">
-  <meta name="theme-color" content="#070b18">
-  <title>apt12.top · 个人主页</title>
-  <style>
-    :root { color-scheme: dark; }
-    * { box-sizing: border-box; }
-    html, body { height: 100%; margin: 0; }
-    body {
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      color: #e8ecf8;
-      background: #070b18;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(60% 60% at 50% 35%, rgba(98, 124, 255, .28), transparent 70%),
-        radial-gradient(45% 45% at 85% 80%, rgba(54, 211, 206, .15), transparent 70%),
-        radial-gradient(45% 45% at 10% 85%, rgba(244, 114, 182, .12), transparent 70%);
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: .7;
-      background-image:
-        radial-gradient(1.5px 1.5px at 20% 30%, #fff, transparent),
-        radial-gradient(1px 1px at 70% 18%, #cdd6ff, transparent),
-        radial-gradient(1.5px 1.5px at 46% 72%, #fff, transparent),
-        radial-gradient(1px 1px at 88% 62%, #b9c4ff, transparent),
-        radial-gradient(1px 1px at 12% 80%, #fff, transparent),
-        radial-gradient(1.5px 1.5px at 58% 42%, #c9d4ff, transparent);
-      background-repeat: repeat;
-      background-size: 340px 300px;
-      animation: twinkle 6s ease-in-out infinite alternate;
-    }
-    main {
-      position: relative;
-      z-index: 1;
-      max-width: 900px;
-      padding: 48px 24px;
-      text-align: center;
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 16px;
-      border: 1px solid rgba(255, 255, 255, .16);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, .06);
-      color: #b9c4ff;
-      font-size: 14px;
-      letter-spacing: .08em;
-    }
-    .badge .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #54e6a5;
-      box-shadow: 0 0 12px #54e6a5;
-    }
-    h1 {
-      margin: 28px 0 10px;
-      font-size: clamp(52px, 11vw, 118px);
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: -.04em;
-      color: transparent;
-      background: linear-gradient(180deg, #fff 20%, #9cb0ff 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-    }
-    .tagline {
-      margin: 0 0 14px;
-      color: #dfe5ff;
-      font-size: clamp(18px, 2.6vw, 26px);
-      letter-spacing: .02em;
-    }
-    .sub {
-      margin: 0;
-      color: #9aa5c4;
-      font-size: clamp(14px, 1.7vw, 17px);
-      line-height: 1.8;
-    }
-    .rule {
-      width: 64px;
-      height: 3px;
-      margin: 30px auto;
-      border-radius: 3px;
-      background: linear-gradient(90deg, #7c8cff, #48d9d1);
-    }
-    footer {
-      position: fixed;
-      right: 0;
-      bottom: 22px;
-      left: 0;
-      z-index: 1;
-      text-align: center;
-      color: #687391;
-      font-size: 13px;
-      letter-spacing: .05em;
-    }
-    @keyframes twinkle {
-      from { opacity: .5; }
-      to { opacity: .95; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      body::after { animation: none; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharedCadence — APT12</title>
+<meta name="description" content="SharedCadence is a modular wearable by APT12 that senses early signs of sensory overload and responds with gentle temperature, airflow and light—supporting autistic and anxious people and their caregivers.">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d1d1f'/%3E%3Cpath d='M20 46L32 18l12 28M25.5 37h13' fill='none' stroke='%23ffffff' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='47' cy='17' r='3.6' fill='%230071e3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <div class="badge"><span class="dot" aria-hidden="true"></span>个人网站 · 已上线</div>
-    <h1>apt12.top</h1>
-    <p class="tagline">欢迎来到我的个人主页</p>
-    <p class="sub">这里正在搭建中，精彩内容即将呈现。</p>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="sub">域名已就绪 · 由 GitHub Pages 提供访问</p>
-  </main>
-  <footer>© 2026 apt12.top</footer>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="APT12 home">APT12</a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#system" data-nav="system">System</a>
+        <a href="#loop" data-nav="loop">Response</a>
+        <a href="#sensing" data-nav="sensing">Sensing</a>
+        <a href="#parts" data-nav="parts">Components</a>
+        <a href="#model" data-nav="model">Model</a>
+        <a href="#specs" data-nav="specs">Specs</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <a class="is-active" href="index.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <p class="hero-eyebrow" data-reveal>SharedCadence · APT12</p>
+    <h1 class="hero-title split" id="heroTitle">Calm, in tune,<br>close to the body.</h1>
+    <p class="hero-lead" data-reveal style="--d:700ms">SharedCadence is a modular wearable that notices early signs of sensory overload and answers with gentle temperature, airflow and light—for autistic and anxious people, and for the caregivers beside them.</p>
+    <div class="hero-actions" data-reveal style="--d:860ms">
+      <a class="btn btn-primary" href="#model">Explore the model</a>
+      <a class="btn btn-ghost" href="#system">Understand the system <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <div class="hero-float">
+        <img src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC waist module studio render with inner electrodes and airflow chambers" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- System -->
+  <section class="section" id="system">
+    <div class="section-head">
+      <h2 class="display split" data-split>Two tiers,<br>one shared cadence.</h2>
+      <p class="lead" data-reveal style="--d:160ms">SharedCadence comes in two configurations. Tier 1 is a wrist-worn sensing patch; Tier 2 adds the SharedC waist module for complete regulation and intervention.</p>
+    </div>
+
+    <div class="tiers">
+      <article class="tier-card" data-reveal>
+        <span class="tier-badge">Tier 01 · Wrist only</span>
+        <h3>Sense, reassure, alert.</h3>
+        <p>Built for people with anxiety and mild autism. The wrist patch monitors physiology and offers a breathing LED, while the companion app sends risk alerts to the user and their guardian.</p>
+        <div class="tier-tags"><span>Breathing LED</span><span>Risk alerts</span><span>Wrist patch</span></div>
+      </article>
+      <article class="tier-card" data-reveal style="--d:90ms">
+        <span class="tier-badge">Tier 02 · Waist + wrist</span>
+        <h3>Complete, adjustable support.</h3>
+        <p>Designed for more severe anxiety. Add the SharedC waist module for temperature and airflow alongside the wrist patch. Users or guardians choose which active functions are enabled.</p>
+        <div class="tier-tags"><span>Temperature</span><span>Airflow</span><span>Full sensing</span></div>
+      </article>
+    </div>
+
+    <article class="product" data-reveal>
+      <figure class="product-media">
+        <img src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC waist module: semicircular shell with inner electrodes and airflow chambers" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>SharedC</h3>
+        <p class="product-sub">Waist-worn regulation module</p>
+        <p class="body">SharedC is worn at the waist. The ESP32 and lithium battery pack sit inside a semicircular shell with a charging-port cutout. Three dry electrodes on the inner protrusion connect to the ECG module; three cambered chambers, each fitted with a ceramic vibration plate, generate gentle airflow. A temperature sensor and thermal regulation strip occupy the space between them, and grooves on both sides reserve room for magnetic attachment points.</p>
+        <p class="part-spec">ESP32 · 3 dry ECG electrodes · temperature sensor + thermal strip · 3 silent airflow chambers · LiPo pack with charging port · magnetic mount</p>
+      </div>
+    </article>
+
+    <article class="product reverse" data-reveal>
+      <figure class="product-media">
+        <img src="hero_wrist.webp" width="1800" height="1400" alt="Wrist sensor patch with ESP32-C3, MAX30102, IMU, GSR and RGB LED" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>Wrist</h3>
+        <p class="product-sub">Wrist / hand sensor patch</p>
+        <p class="body">The wrist patch integrates an ESP32-C3, MAX30102 optical sensor, IMU, WS2812B LED and GSR sensor inside a flat silicone block. Openings expose the optical path and GSR electrodes, while a replaceable skin-friendly adhesive strip holds the patch in place on the wrist or hand.</p>
+        <p class="part-spec">ESP32-C3 · MAX30102 pulse oximetry · IMU · WS2812B LED · GSR sensor · replaceable adhesive strip</p>
+      </div>
+    </article>
+
+    <article class="product" data-reveal>
+      <figure class="product-media">
+        <img src="hero_wrist_back.webp" width="1800" height="1400" alt="Back of the wrist patch: CR1220 coin-cell holder with gold-plated contacts" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>Power</h3>
+        <p class="product-sub">Independent, replaceable, low-profile</p>
+        <p class="body">The back of the wrist patch carries a low-profile surface-mount holder and a CR1220 coin cell (Ø12.5 × 2.0 mm), giving the patch its own power supply. An open clip and gold-plated spring contacts hold the cell without soldering: the positive spring arches over the top, the negative tab rests against the side. SharedC runs on a rechargeable LiPo pack with a charging-port cutout in the shell.</p>
+        <p class="part-spec">CR1220 coin cell · surface-mount holder · gold-plated contacts · LCP housing · LiPo pack for SharedC</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- Response loop -->
+  <section class="section" id="loop">
+    <div class="section-head">
+      <h2 class="display split" data-split>A loop that learns you.</h2>
+      <p class="lead" data-reveal style="--d:160ms">A personal baseline is set from the user's current health and updated only with new data that proves stable. From there, SharedCadence reads the moment and responds in measured steps; a dual-baseline strategy is under evaluation.</p>
+    </div>
+    <ol class="loop">
+      <li class="loop-step" data-reveal>
+        <span class="step-no">01</span>
+        <h3>Sense</h3>
+        <p>Raw signals are filtered. A dedicated IMU pipeline removes motion interference, and first-order differences with duration checks strip transient noise.</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:70ms">
+        <span class="step-no">02</span>
+        <h3>Assess</h3>
+        <p>An adaptive baseline compares the present with the person's own normal. A signal that deviates but stays relatively stable is Level 1; further drift toward a dangerous range is Level 2.</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:140ms">
+        <span class="step-no">03</span>
+        <h3>Respond</h3>
+        <p>Before stimulation begins, the user and guardian are alerted. Level 1 starts the breathing LED. Level 2 adds gentle temperature and, if needed, gradually increasing airflow.</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:210ms">
+        <span class="step-no">04</span>
+        <h3>Safeguard</h3>
+        <p>As signs move back toward baseline, stimulation eases. If adverse signs appear, every adjustment stops immediately while monitoring continues in real time.</p>
+      </li>
+    </ol>
+    <p class="loop-note" data-reveal>Every active function in Tier 2 can be switched on or off by the user or their guardian.</p>
+  </section>
+
+  <!-- Sensing -->
+  <section class="section" id="sensing">
+    <div class="sensing-head">
+      <h2 class="display split" data-split>Seven senses,<br>one calm loop.</h2>
+      <div class="sensing-side">
+        <p class="lead" data-reveal style="--d:160ms">From ECG to skin conductance, from posture to airflow, seven sensing and actuation paths work as one system—gathering a personal picture and answering gently in time.</p>
+        <div class="stats" data-reveal style="--d:300ms">
+          <div class="stat"><span class="num" data-count="2" data-pad="2">00</span><span class="stat-label">Tiers</span></div>
+          <div class="stat"><span class="num" data-count="7" data-pad="2">00</span><span class="stat-label">Sensing &amp; actuation paths</span></div>
+          <div class="stat"><span class="num" data-count="2" data-pad="2">00</span><span class="stat-label">Espressif controllers</span></div>
+        </div>
+      </div>
+    </div>
+
+    <ol class="sense-list">
+      <li class="sense-row" data-reveal>
+        <span class="sense-no">01</span>
+        <div class="sense-name"><h3>Dry ECG electrodes <em>×3</em></h3><span class="sense-en">Electrocardiogram · Waist module</span></div>
+        <p class="sense-desc">Three dry electrodes on the inner protrusion of SharedC connect to the ECG module, capturing cardiac activity without conductive gel.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:60ms">
+        <span class="sense-no">02</span>
+        <div class="sense-name"><h3>Pulse oximetry</h3><span class="sense-en">MAX30102 · Wrist patch</span></div>
+        <p class="sense-desc">Optical heart-rate and blood-oxygen sensing, read through an opening in the silicone block as part of the physiological baseline.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:120ms">
+        <span class="sense-no">03</span>
+        <div class="sense-name"><h3>GSR</h3><span class="sense-en">Galvanic skin response · Wrist patch</span></div>
+        <p class="sense-desc">Skin-conductance electrodes on the wrist patch reflect sympathetic arousal and stress responses.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:180ms">
+        <span class="sense-no">04</span>
+        <div class="sense-name"><h3>IMU</h3><span class="sense-en">Inertial measurement · Wrist patch</span></div>
+        <p class="sense-desc">Tracks wrist posture and motion—separating movement from signal, and detecting exploratory actions as a sign of self-regulation.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:240ms">
+        <span class="sense-no">05</span>
+        <div class="sense-name"><h3>Temperature</h3><span class="sense-en">Thermal feedback · Waist module</span></div>
+        <p class="sense-desc">A temperature sensor reads skin temperature while the thermal regulation strip delivers gentle warming or cooling.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:300ms">
+        <span class="sense-no">06</span>
+        <div class="sense-name"><h3>Silent airflow <em>×3</em></h3><span class="sense-en">Cambered chambers · Waist module</span></div>
+        <p class="sense-desc">Three cambered chambers with ceramic vibration plates generate adjustable airflow without the noise of pumps or fans.</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:360ms">
+        <span class="sense-no">07</span>
+        <div class="sense-name"><h3>Breathing LED</h3><span class="sense-en">WS2812B · Wrist patch</span></div>
+        <p class="sense-desc">A soft breathing light on the wrist offers immediate, low-demand visual feedback and gentle regulation.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Components -->
+  <section class="section" id="parts">
+    <div class="section-head">
+      <h2 class="display split" data-split>The hardware,<br>up close.</h2>
+      <p class="lead" data-reveal style="--d:160ms">Selected building blocks from our component library, re-modelled and studio-rendered in Blender. Each one plays a small, specific role in SharedCadence.</p>
+    </div>
+    <div class="parts-grid">
+      <article class="part-card" data-reveal>
+        <figure class="part-media"><img src="part_esp32.webp" width="1400" height="1050" alt="ESP32 development board with gold headers and metal shield" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">01</span>
+          <h3>ESP32 dev board</h3>
+          <span class="part-role">Main controller · SharedC</span>
+          <p>Dual-core Espressif module on the waist board, handling sensing, baseline logic and airflow control.</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:70ms">
+        <figure class="part-media"><img src="part_lipo.webp" width="1400" height="1050" alt="Silver lithium-polymer pouch cell with protection board, wires and connector" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">02</span>
+          <h3>LiPo pouch cell</h3>
+          <span class="part-role">Power · SharedC</span>
+          <p>Rechargeable lithium-polymer pack inside the waist shell; a cutout leaves the charging port accessible.</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:140ms">
+        <figure class="part-media"><img src="part_max.webp" width="1400" height="1050" alt="MAX30102 optical sensor module with QFN chip and passive components" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">03</span>
+          <h3>MAX30102 module</h3>
+          <span class="part-role">Pulse oximetry · Wrist</span>
+          <p>Optical heart-rate and blood-oxygen sensor behind the opening in the wrist patch.</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal>
+        <figure class="part-media"><img src="part_led_rgb.webp" width="1400" height="1050" alt="RGB LED module with amber dome lens, four gold pins and dark board" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">04</span>
+          <h3>RGB LED module</h3>
+          <span class="part-role">Light feedback · Wrist</span>
+          <p>Four-pin indicator stage behind the breathing-light response that guides and reassures.</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:70ms">
+        <figure class="part-media"><img src="part_blue_pcb.webp" width="1400" height="1050" alt="Blue mixed-signal sensor board with QFN chip and header pads" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">05</span>
+          <h3>Sensor board</h3>
+          <span class="part-role">Signal front end</span>
+          <p>A compact mixed-signal breakout with QFN front end and header pads—part of our sensor evaluation hardware.</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:140ms">
+        <figure class="part-media"><img src="part_sensor1.webp" width="1400" height="1050" alt="Temperature sensor module with round metal can and four pins" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">06</span>
+          <h3>Temperature sensor</h3>
+          <span class="part-role">Thermal feedback</span>
+          <p>Round metal-can sensor module; temperature readings feed the thermal regulation loop.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Interactive model -->
+  <section class="section" id="model">
+    <div class="section-head">
+      <h2 class="display split" data-split>See every curve.</h2>
+      <p class="lead" data-reveal style="--d:160ms">Drag to rotate, scroll to zoom. Inspect the SharedC waist module and the wrist sensor patch from every angle—from the curved shell to the battery on the back.</p>
+    </div>
+    <div class="stage" id="modelStage" data-reveal>
+      <div class="stage-poster" id="modelPoster">
+        <img id="posterImg" src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC waist module structure render">
+      </div>
+      <div class="stage-canvas" id="modelCanvas"></div>
+      <div class="stage-overlay" id="modelOverlay">
+        <button class="btn btn-primary" id="loadModelBtn" type="button">Launch interactive model</button>
+        <p class="stage-note" id="stageNote">About 21 MB · drag to rotate and zoom after loading</p>
+      </div>
+      <div class="stage-bar" id="modelBar" hidden>
+        <div class="stage-tabs" role="tablist" aria-label="Choose a model">
+          <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-model="sharedc">SharedC · Waist module</button>
+          <button class="stage-tab" type="button" role="tab" aria-selected="false" data-model="wrist">Wrist · Sensor patch</button>
+        </div>
+        <span class="stage-hint" id="stageHint">Drag to rotate · Scroll to zoom · Pinch to pan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="section" id="specs">
+    <div class="section-head">
+      <h2 class="display split" data-split>Details, by design.</h2>
+      <p class="lead" data-reveal style="--d:160ms">Two tiers, seven sensing and actuation paths, two Espressif controllers and independent power—shared cadence in one modular system.</p>
+    </div>
+    <dl class="spec-list">
+      <div class="spec-row" data-reveal><dt>System architecture</dt><dd>Two-tier modular system · Tier 1: wrist patch · Tier 2: SharedC waist module + wrist patch</dd></div>
+      <div class="spec-row" data-reveal style="--d:50ms"><dt>Controllers</dt><dd>ESP32 (waist) · ESP32-C3 (wrist)</dd></div>
+      <div class="spec-row" data-reveal style="--d:100ms"><dt>Waist sensing</dt><dd>3 dry ECG electrodes · temperature sensor</dd></div>
+      <div class="spec-row" data-reveal style="--d:150ms"><dt>Wrist sensing</dt><dd>MAX30102 pulse oximetry · GSR · IMU</dd></div>
+      <div class="spec-row" data-reveal style="--d:200ms"><dt>Regulation</dt><dd>Thermal regulation strip · 3 cambered airflow chambers · WS2812B breathing LED</dd></div>
+      <div class="spec-row" data-reveal style="--d:250ms"><dt>Structure</dt><dd>Semicircular waist shell with magnetic grooves · silicone wrist block · replaceable adhesive strip</dd></div>
+      <div class="spec-row" data-reveal style="--d:300ms"><dt>Power</dt><dd>Rechargeable LiPo pack with charging port (waist) · CR1220 coin cell + surface-mount holder (wrist)</dd></div>
+      <div class="spec-row" data-reveal style="--d:350ms"><dt>Output</dt><dd>Breathing LED · temperature and airflow · risk alerts to user and guardian via the companion app</dd></div>
+    </dl>
+    <p class="spec-note">SharedCadence is a competition concept and is not a medical device; it is positioned as a daily-life regulation and early-warning companion, not a diagnostic tool or a therapy substitute.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">APT12<span>SharedCadence · A modular wearable for sensory regulation<br>Competition concept — not a medical device.</span></div>
+    <nav class="footer-nav" aria-label="Footer sections">
+      <a href="#system">System</a>
+      <a href="#loop">Response</a>
+      <a href="#sensing">Sensing</a>
+      <a href="#parts">Components</a>
+      <a href="#model">Model</a>
+      <a href="#specs">Specs</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 APT12 · SharedCadence</span>
+    <span>Blender · glTF · Web</span>
+  </div>
+</footer>
+
+<noscript>
+  <style>
+    [data-reveal], .split .ch-in { opacity: 1 !important; transform: none !important; filter: none !important; }
+  </style>
+</noscript>
+<script type="module" src="model-viewer.min.js"></script>
+<script src="main.js" defer></script>
 </body>
 </html>

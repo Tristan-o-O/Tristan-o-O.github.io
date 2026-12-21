@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharedCadence 共享节律 — APT12</title>
+<meta name="description" content="SharedCadence 是 APT12 团队的模块化可穿戴系统：捕捉感官过载的早期信号，以温度、气流与柔光温和回应，为自闭症与焦虑人群及照护者提供支持。">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d1d1f'/%3E%3Cpath d='M20 46L32 18l12 28M25.5 37h13' fill='none' stroke='%23ffffff' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='47' cy='17' r='3.6' fill='%230071e3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="APT12 首页">APT12</a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#system" data-nav="system">系统</a>
+        <a href="#loop" data-nav="loop">响应</a>
+        <a href="#sensing" data-nav="sensing">感知</a>
+        <a href="#parts" data-nav="parts">零件</a>
+        <a href="#model" data-nav="model">模型</a>
+        <a href="#specs" data-nav="specs">规格</a>
+      </nav>
+      <div class="lang-switch" aria-label="语言">
+        <a href="index.html" hreflang="en" lang="en">EN</a>
+        <a class="is-active" href="zh.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <p class="hero-eyebrow" data-reveal>SharedCadence · APT12</p>
+    <h1 class="hero-title split" id="heroTitle">把平静，<br>带在身边。</h1>
+    <p class="hero-lead" data-reveal style="--d:700ms">SharedCadence 是一套模块化可穿戴系统：捕捉感官过载的早期信号，以温度、气流与柔光温和回应——为自闭症与焦虑人群，也为陪伴在他们身边的人。</p>
+    <div class="hero-actions" data-reveal style="--d:860ms">
+      <a class="btn btn-primary" href="#model">探索交互模型</a>
+      <a class="btn btn-ghost" href="#system">了解系统 <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <div class="hero-float">
+        <img src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC 腰部模块棚拍渲染图：弧形壳体与内侧电极、气流腔" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- System -->
+  <section class="section" id="system">
+    <div class="section-head">
+      <h2 class="display split" data-split>两层配置，<br>同一套节律。</h2>
+      <p class="lead" data-reveal style="--d:160ms">SharedCadence 提供两种配置：Tier 1 是腕部传感器贴片；Tier 2 在此基础上加入 SharedC 腰部模块，形成完整的调节与干预系统。</p>
+    </div>
+
+    <div class="tiers">
+      <article class="tier-card" data-reveal>
+        <span class="tier-badge">Tier 01 · 仅腕部贴片</span>
+        <h3>感知、安抚、提醒。</h3>
+        <p>面向焦虑人群与轻度自闭症用户。腕部贴片监测生理信号并提供呼吸灯引导，配套应用向用户与监护人推送风险提醒。</p>
+        <div class="tier-tags"><span>呼吸灯</span><span>风险提醒</span><span>腕部贴片</span></div>
+      </article>
+      <article class="tier-card" data-reveal style="--d:90ms">
+        <span class="tier-badge">Tier 02 · 腰部 + 腕部</span>
+        <h3>完整、可调的干预。</h3>
+        <p>面向更严重的焦虑状态。在腕部贴片之外加入 SharedC 腰部模块，提供温度与气流调节；用户或监护人可自行选择开启哪些主动功能。</p>
+        <div class="tier-tags"><span>温度调节</span><span>气流调节</span><span>完整感知</span></div>
+      </article>
+    </div>
+
+    <article class="product" data-reveal>
+      <figure class="product-media">
+        <img src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC 腰部模块：半圆形壳体，内侧为电极与气流腔" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>SharedC</h3>
+        <p class="product-sub">腰部调节模块</p>
+        <p class="body">SharedC 佩戴在腰部。ESP32 与锂电池包位于半圆形壳体内，壳体为充电口预留开孔。内侧凸起上的三枚干电极连接 ECG 模块；三个弧面气流腔各配一枚陶瓷振动片，用于产生轻柔气流；温度传感器与温度调节带分布在气流腔之间；两侧的凹槽为磁吸固定点预留空间。</p>
+        <p class="part-spec">ESP32 · 3 枚干电极（ECG）· 温度传感器 + 温度调节带 · 3 个静音气流腔 · 锂电池包与充电口 · 磁吸固定</p>
+      </div>
+    </article>
+
+    <article class="product reverse" data-reveal>
+      <figure class="product-media">
+        <img src="hero_wrist.webp" width="1800" height="1400" alt="腕部传感器贴片：集成 ESP32-C3、MAX30102、IMU、GSR 与 RGB 指示灯" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>Wrist</h3>
+        <p class="product-sub">腕部 / 手部传感器贴片</p>
+        <p class="body">腕部贴片将 ESP32-C3、MAX30102 光学传感器、IMU、WS2812B 指示灯与 GSR 传感器集成在扁平硅胶块中。开孔露出光学检测路径与 GSR 电极，可更换的亲肤胶贴将贴片固定在手腕或手部。</p>
+        <p class="part-spec">ESP32-C3 · MAX30102 心率/血氧 · IMU · WS2812B 指示灯 · GSR 传感器 · 可更换亲肤胶贴</p>
+      </div>
+    </article>
+
+    <article class="product" data-reveal>
+      <figure class="product-media">
+        <img src="hero_wrist_back.webp" width="1800" height="1400" alt="腕部贴片背面：CR1220 纽扣电池与镀金弹片电池座" loading="lazy" data-parallax="0.05">
+      </figure>
+      <div class="product-copy">
+        <h3>Power</h3>
+        <p class="product-sub">独立、可换、低轮廓</p>
+        <p class="body">腕部贴片背面集成低轮廓贴片电池座与一枚 CR1220 纽扣电池（Ø12.5 × 2.0 mm），为贴片独立供电。开口式卡扣配合镀金弹片固定电芯，无需焊接：正极弹片拱过电芯顶面，负极叶片贴合侧壁。SharedC 则使用可充电锂电池包，壳体为充电口预留开孔。</p>
+        <p class="part-spec">CR1220 纽扣电池 · 贴片电池座 · 镀金弹片 · LCP 座体 · SharedC 锂电池包</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- Response loop -->
+  <section class="section" id="loop">
+    <div class="section-head">
+      <h2 class="display split" data-split>一条会学习的调节回路。</h2>
+      <p class="lead" data-reveal style="--d:160ms">系统根据用户当前的健康与身体状态建立个人基线，并且只在确认新数据稳定、符合当前情况时才更新；双基线策略也在评估之中。此后，SharedCadence 读取当下状态，分步温和回应。</p>
+    </div>
+    <ol class="loop">
+      <li class="loop-step" data-reveal>
+        <span class="step-no">01</span>
+        <h3>感知</h3>
+        <p>原始信号先经过滤波。IMU 使用独立处理流程去除运动干扰，并以一阶差分与持续时间剔除瞬态噪声。</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:70ms">
+        <span class="step-no">02</span>
+        <h3>评估</h3>
+        <p>自适应基线将当下与用户自己的常态比较：信号偏离基线但相对稳定为一级风险；继续向危险区间漂移为二级风险。</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:140ms">
+        <span class="step-no">03</span>
+        <h3>回应</h3>
+        <p>刺激开始前，系统先向用户与监护人发出提醒。一级风险启动呼吸灯；二级风险先进行温和的温度调节，必要时逐步提高气流强度。</p>
+      </li>
+      <li class="loop-step" data-reveal style="--d:210ms">
+        <span class="step-no">04</span>
+        <h3>保护</h3>
+        <p>当数据改善、接近基线时，刺激逐步减弱；若出现不良迹象，所有调节立即停止，同时持续保持实时监测。</p>
+      </li>
+    </ol>
+    <p class="loop-note" data-reveal>Tier 2 的每一项主动功能，都可以由用户或监护人自由开启或关闭。</p>
+  </section>
+
+  <!-- Sensing -->
+  <section class="section" id="sensing">
+    <div class="sensing-head">
+      <h2 class="display split" data-split>七种感知与调节，<br>收进一套系统。</h2>
+      <div class="sensing-side">
+        <p class="lead" data-reveal style="--d:160ms">从 ECG 到皮肤电，从姿态到气流，七条感知与执行路径协同工作：读懂个人的状态，并及时给出温和回应。</p>
+        <div class="stats" data-reveal style="--d:300ms">
+          <div class="stat"><span class="num" data-count="2" data-pad="2">00</span><span class="stat-label">配置层级</span></div>
+          <div class="stat"><span class="num" data-count="7" data-pad="2">00</span><span class="stat-label">感知与执行路径</span></div>
+          <div class="stat"><span class="num" data-count="2" data-pad="2">00</span><span class="stat-label">颗 Espressif 主控</span></div>
+        </div>
+      </div>
+    </div>
+
+    <ol class="sense-list">
+      <li class="sense-row" data-reveal>
+        <span class="sense-no">01</span>
+        <div class="sense-name"><h3>干电极 <em>×3</em></h3><span class="sense-en">ECG · 腰部模块</span></div>
+        <p class="sense-desc">SharedC 内侧凸起上的三枚干电极连接 ECG 模块，无需导电胶即可采集心电活动。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:60ms">
+        <span class="sense-no">02</span>
+        <div class="sense-name"><h3>光学心率血氧</h3><span class="sense-en">MAX30102 · 腕部贴片</span></div>
+        <p class="sense-desc">通过硅胶块开孔进行光学心率与血氧检测，作为生理基线的一部分。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:120ms">
+        <span class="sense-no">03</span>
+        <div class="sense-name"><h3>GSR 皮肤电</h3><span class="sense-en">Galvanic Skin Response · 腕部贴片</span></div>
+        <p class="sense-desc">腕部贴片上的皮肤电电极反映交感神经唤起与压力反应。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:180ms">
+        <span class="sense-no">04</span>
+        <div class="sense-name"><h3>IMU 姿态</h3><span class="sense-en">惯性测量 · 腕部贴片</span></div>
+        <p class="sense-desc">感知腕部姿态与运动，将运动与信号分离，并识别用户的探索性自我调节动作。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:240ms">
+        <span class="sense-no">05</span>
+        <div class="sense-name"><h3>温度</h3><span class="sense-en">温度反馈 · 腰部模块</span></div>
+        <p class="sense-desc">温度传感器读取皮肤温度，温度调节带提供温和的加热或制冷。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:300ms">
+        <span class="sense-no">06</span>
+        <div class="sense-name"><h3>静音气流 <em>×3</em></h3><span class="sense-en">弧面气流腔 · 腰部模块</span></div>
+        <p class="sense-desc">三个弧面气流腔配合陶瓷振动片，可调节气流，同时避免泵与风扇的噪声。</p>
+      </li>
+      <li class="sense-row" data-reveal style="--d:360ms">
+        <span class="sense-no">07</span>
+        <div class="sense-name"><h3>呼吸灯</h3><span class="sense-en">WS2812B · 腕部贴片</span></div>
+        <p class="sense-desc">腕部的柔和呼吸灯光提供直接、低负担的视觉反馈与温和引导。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Components -->
+  <section class="section" id="parts">
+    <div class="section-head">
+      <h2 class="display split" data-split>把硬件，<br>放到眼前。</h2>
+      <p class="lead" data-reveal style="--d:160ms">从我们的零件库中挑选出的几个基础模块，在 Blender 中重新建模并棚拍渲染。每一件都在 SharedCadence 中承担具体的角色。</p>
+    </div>
+    <div class="parts-grid">
+      <article class="part-card" data-reveal>
+        <figure class="part-media"><img src="part_esp32.webp" width="1400" height="1050" alt="ESP32 开发板：镀金排针与金属屏蔽罩" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">01</span>
+          <h3>ESP32 开发板</h3>
+          <span class="part-role">主控 · SharedC</span>
+          <p>腰部主板上的双核 Espressif 模组，负责传感采集、基线逻辑与气流控制。</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:70ms">
+        <figure class="part-media"><img src="part_lipo.webp" width="1400" height="1050" alt="银色软包锂聚合物电池，带保护板、导线与插头" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">02</span>
+          <h3>锂聚合物电池</h3>
+          <span class="part-role">供电 · SharedC</span>
+          <p>位于腰部壳体内，可充电的锂聚合物电池包；壳体为充电口留出开孔。</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:140ms">
+        <figure class="part-media"><img src="part_max.webp" width="1400" height="1050" alt="MAX30102 光学传感器模块：QFN 芯片与外围元件" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">03</span>
+          <h3>MAX30102 传感器模块</h3>
+          <span class="part-role">光学心率血氧 · 腕部</span>
+          <p>位于腕部贴片开孔后的光学心率与血氧传感器。</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal>
+        <figure class="part-media"><img src="part_led_rgb.webp" width="1400" height="1050" alt="RGB LED 模块：琥珀色圆顶透镜、四根金色排针与深色基板" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">04</span>
+          <h3>RGB LED 模块</h3>
+          <span class="part-role">灯光反馈 · 腕部</span>
+          <p>四针指示单元，承担呼吸灯的引导与安抚反馈。</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:70ms">
+        <figure class="part-media"><img src="part_blue_pcb.webp" width="1400" height="1050" alt="蓝色混合信号传感电路板：QFN 芯片与排针焊盘" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">05</span>
+          <h3>传感电路板</h3>
+          <span class="part-role">信号前端</span>
+          <p>紧凑的 QFN 混合信号 breakout，带排针焊盘，是传感器评估硬件的一部分。</p>
+        </div>
+      </article>
+      <article class="part-card" data-reveal style="--d:140ms">
+        <figure class="part-media"><img src="part_sensor1.webp" width="1400" height="1050" alt="温度传感器模块：圆形金属罐与四根引脚" loading="lazy"></figure>
+        <div class="part-body">
+          <span class="part-index">06</span>
+          <h3>温度传感器</h3>
+          <span class="part-role">温度反馈</span>
+          <p>圆形金属封装传感器模块，温度读数用于温度调节回路。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Interactive model -->
+  <section class="section" id="model">
+    <div class="section-head">
+      <h2 class="display split" data-split>看得见的结构。</h2>
+      <p class="lead" data-reveal style="--d:160ms">模型不只是陈列，也是理解产品的方式。拖拽旋转、缩放细看：从弧形的腰部壳体，到腕部贴片背面的纽扣电池。</p>
+    </div>
+    <div class="stage" id="modelStage" data-reveal>
+      <div class="stage-poster" id="modelPoster">
+        <img id="posterImg" src="hero_sharedc.webp" width="1800" height="1400" alt="SharedC 腰部模块结构渲染图">
+      </div>
+      <div class="stage-canvas" id="modelCanvas"></div>
+      <div class="stage-overlay" id="modelOverlay">
+        <button class="btn btn-primary" id="loadModelBtn" type="button">启动交互模型</button>
+        <p class="stage-note" id="stageNote">约 21 MB · 加载后可拖拽旋转、缩放查看</p>
+      </div>
+      <div class="stage-bar" id="modelBar" hidden>
+        <div class="stage-tabs" role="tablist" aria-label="选择模型">
+          <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-model="sharedc">SharedC 腰部模块</button>
+          <button class="stage-tab" type="button" role="tab" aria-selected="false" data-model="wrist">Wrist 传感器贴片</button>
+        </div>
+        <span class="stage-hint" id="stageHint">拖拽旋转 · 滚轮缩放 · 双指平移</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="section" id="specs">
+    <div class="section-head">
+      <h2 class="display split" data-split>规格，藏在细节里。</h2>
+      <p class="lead" data-reveal style="--d:160ms">两层配置、七条感知与执行路径、两颗 Espressif 主控与独立供电——同一套节律，装进一个模块化系统。</p>
+    </div>
+    <dl class="spec-list">
+      <div class="spec-row" data-reveal><dt>系统架构</dt><dd>两层模块化系统 · Tier 1：腕部贴片 · Tier 2：SharedC 腰部模块 + 腕部贴片</dd></div>
+      <div class="spec-row" data-reveal style="--d:50ms"><dt>主控</dt><dd>ESP32（腰部）· ESP32-C3（腕部）</dd></div>
+      <div class="spec-row" data-reveal style="--d:100ms"><dt>腰部传感</dt><dd>干电极 ×3（ECG）· 温度传感器</dd></div>
+      <div class="spec-row" data-reveal style="--d:150ms"><dt>腕部传感</dt><dd>MAX30102 心率/血氧 · GSR · IMU</dd></div>
+      <div class="spec-row" data-reveal style="--d:200ms"><dt>调节执行</dt><dd>温度调节带 · 3 个弧面气流腔 · WS2812B 呼吸灯</dd></div>
+      <div class="spec-row" data-reveal style="--d:250ms"><dt>结构</dt><dd>半圆形腰部壳体（带磁吸槽）· 硅胶腕部基块 · 可更换亲肤胶贴</dd></div>
+      <div class="spec-row" data-reveal style="--d:300ms"><dt>供电</dt><dd>可充电锂聚合物电池包 + 充电口（腰部）· CR1220 纽扣电池 + 贴片电池座（腕部）</dd></div>
+      <div class="spec-row" data-reveal style="--d:350ms"><dt>输出</dt><dd>呼吸灯 · 温度与气流 · 通过配套应用向用户与监护人推送风险提醒</dd></div>
+    </dl>
+    <p class="spec-note">SharedCadence 为竞赛概念方案，非医疗器械；定位为日常调节与早期提醒的伙伴，而非诊断工具或治疗替代。</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">APT12<span>SharedCadence · 面向感官调节的模块化可穿戴系统<br>竞赛概念方案，非医疗器械。</span></div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="#system">系统</a>
+      <a href="#loop">响应</a>
+      <a href="#sensing">感知</a>
+      <a href="#parts">零件</a>
+      <a href="#model">模型</a>
+      <a href="#specs">规格</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 APT12 · SharedCadence</span>
+    <span>Blender · glTF · Web</span>
+  </div>
+</footer>
+
+<noscript>
+  <style>
+    [data-reveal], .split .ch-in { opacity: 1 !important; transform: none !important; filter: none !important; }
+  </style>
+</noscript>
+<script type="module" src="model-viewer.min.js"></script>
+<script src="main.js" defer></script>
+</body>
+</html>
