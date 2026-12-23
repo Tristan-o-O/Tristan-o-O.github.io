@@ -1119,6 +1119,15 @@ html[lang="en"] .sensing-head .display {
   color: var(--faint);
 }
 
+.footer-note {
+  max-width: var(--max);
+  margin: 14px auto 0;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: var(--faint);
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {
