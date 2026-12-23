@@ -1122,8 +1122,8 @@ html[lang="en"] .sensing-head .display {
 .footer-note {
   max-width: var(--max);
   margin: 14px auto 0;
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 11px;
+  line-height: 1.5;
   letter-spacing: .02em;
   color: var(--faint);
 }
